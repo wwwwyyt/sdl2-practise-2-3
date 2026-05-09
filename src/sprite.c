@@ -27,7 +27,9 @@ void SPRITE_CreateByFile(Sprite *sprite, const char *filename) {
 
 void SPRITE_Update(Sprite *sprite, Object *object) {
   if (sprite->timer == sprite->tickPerFrame) {
-    APP_blit(sprite->frames[sprite->frameIdx], object->P.x, object->P.y);
-    (sprite->timer)++;
+    sprite->frameIdx += (sprite->frameIdx + 1) % sprite->frameCnt;
+    sprite->timer = 0;
   }
+  APP_blit(sprite->frames[sprite->frameIdx], object->P.x, object->P.y);  
+  (sprite->timer)++;
 }
