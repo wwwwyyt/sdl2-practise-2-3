@@ -17,7 +17,7 @@ void SPRITE_CreateByFile(Sprite *sprite, const char *filename) {
   }
 
   line = READER_getline(&reader);
-  sprite->tickPerFrame = (int)READER_strtol(line, 10);
+  sprite->tickPerFrame = (Uint32)READER_strtol(line, 10);
 
   line = READER_getline(&reader);
   sprite->loop = (bool)READER_strtol(line, 10);
@@ -25,6 +25,9 @@ void SPRITE_CreateByFile(Sprite *sprite, const char *filename) {
   READER_Destroy(&reader);
 }
 
-void SPRITE_Update(Sprite *sprite, Object *object, Uint32 time) {
-
+void SPRITE_Update(Sprite *sprite, Object *object) {
+  if (sprite->timer == sprite->tickPerFrame) {
+    APP_blit(sprite->frames[sprite->frameIdx], object->P.x, object->P.y);
+    (sprite->timer)++;
+  }
 }
