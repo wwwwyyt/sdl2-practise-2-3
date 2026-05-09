@@ -1,0 +1,45 @@
+#include "main.h"
+
+// 以下头文件都是用于临时测试用的，正常应该放在 main.h 里
+#include "player_object.h"
+#include "shooter.h"
+#include "entity.h"
+#include "camera.h"
+#include "reader.h"
+
+App app;
+
+int main(int argc, char *argv[]) {
+
+  long then = 0; float remainder = 0;
+
+  // APP_Create();
+  APP_CreateByFile("scripts/app.txt");
+  
+  atexit(APP_cleanup);
+
+  // create
+  PlayerObject pE;
+  PLAYER_OBJECT_CreateByFile(&pE, "scripts/player_object.txt");
+  SDL_Texture *background = APP_loadTexture("gfx/grid.png");
+  TTF_Font *font = APP_loadFont("ttf/VonwaonBitmap 12px.ttf", 12);
+  SDL_Color textColor = {255, 0, 0};
+  SDL_Surface *textSurface = TTF_RenderUTF8_Solid_Wrapped(font, "Hello world! \n 你好，世界！", textColor, 0);
+  SDL_Texture *textTexture = SDL_CreateTextureFromSurface( app.renderer, textSurface);
+  while (1) {
+    APP_prepareScene();
+    APP_doInput();
+    
+    // update
+    APP_blit(background, 160, 120);
+    APP_blit(textTexture, 160, 120);
+    PLAYER_OBJECT_Update(&pE, &(app.keyboard[app.input_A]), &(app.keyboard[app.input_Up]), &(app.keyboard[app.input_Down]), &(app.keyboard[app.input_Left]), &(app.keyboard[app.input_Right]));
+    
+    APP_presentScene();
+    APP_capFrameRate(&then, &remainder);
+  }
+  // destroy
+  TTF_CloseFont(font);
+  
+  return 0;
+}

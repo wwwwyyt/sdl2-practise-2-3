@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "/home/we/Documents/Projects/Learn SDL2/练习/P2-active/3/P2"
+  "/home/we/Documents/Projects/Learn SDL2/练习/P2-active/3/P2.pdb"
+  "CMakeFiles/P2.dir/src/app.c.o"
+  "CMakeFiles/P2.dir/src/app.c.o.d"
+  "CMakeFiles/P2.dir/src/bullet.c.o"
+  "CMakeFiles/P2.dir/src/bullet.c.o.d"
+  "CMakeFiles/P2.dir/src/camera.c.o"
+  "CMakeFiles/P2.dir/src/camera.c.o.d"
+  "CMakeFiles/P2.dir/src/entity.c.o"
+  "CMakeFiles/P2.dir/src/entity.c.o.d"
+  "CMakeFiles/P2.dir/src/entity_object.c.o"
+  "CMakeFiles/P2.dir/src/entity_object.c.o.d"
+  "CMakeFiles/P2.dir/src/list.c.o"
+  "CMakeFiles/P2.dir/src/list.c.o.d"
+  "CMakeFiles/P2.dir/src/main.c.o"
+  "CMakeFiles/P2.dir/src/main.c.o.d"
+  "CMakeFiles/P2.dir/src/object.c.o"
+  "CMakeFiles/P2.dir/src/object.c.o.d"
+  "CMakeFiles/P2.dir/src/player.c.o"
+  "CMakeFiles/P2.dir/src/player.c.o.d"
+  "CMakeFiles/P2.dir/src/player_object.c.o"
+  "CMakeFiles/P2.dir/src/player_object.c.o.d"
+  "CMakeFiles/P2.dir/src/queue.c.o"
+  "CMakeFiles/P2.dir/src/queue.c.o.d"
+  "CMakeFiles/P2.dir/src/reader.c.o"
+  "CMakeFiles/P2.dir/src/reader.c.o.d"
+  "CMakeFiles/P2.dir/src/script.c.o"
+  "CMakeFiles/P2.dir/src/script.c.o.d"
+  "CMakeFiles/P2.dir/src/shooter.c.o"
+  "CMakeFiles/P2.dir/src/shooter.c.o.d"
+  "CMakeFiles/P2.dir/src/sprite.c.o"
+  "CMakeFiles/P2.dir/src/sprite.c.o.d"
+  "CMakeFiles/P2.dir/src/stage.c.o"
+  "CMakeFiles/P2.dir/src/stage.c.o.d"
+  "CMakeFiles/P2.dir/src/text.c.o"
+  "CMakeFiles/P2.dir/src/text.c.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/P2.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,5 @@
+2
+ttf/SarasaFixedSlabSC-ExtraLight.ttf
+16
+ttf/VonwaonBitmap 12px.ttf
+12

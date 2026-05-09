@@ -1,0 +1,18 @@
+#ifndef ANIMATION_H
+#define ANIMATION_H
+
+#include "common.h"
+#include "app.h"
+#include "object.h"
+
+typedef struct {
+  SDL_Texture **frames;
+  size_t size;
+} Animation;
+
+void ANIMATION_Create(Animation *animation, size_t size);
+void ANIMATION_Update(Animation *animation, size_t idx, Object *object);
+void ANIMATION_load_frame(Animation *animation, size_t idx, char *filename);
+SDL_Texture *ANIMATION_get_frame(Animation *animation, size_t idx);
+
+#endif

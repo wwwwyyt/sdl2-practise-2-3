@@ -1,0 +1,30 @@
+#include "sprite.h"
+
+void SPRITE_CreateByFile(Sprite *sprite, const char *filename) {
+  memset(sprite, 0, sizeof(Sprite));
+
+  Reader reader;
+  READER_Create(&reader, filename);
+  char *line = NULL;
+
+  line = READER_getline(&reader);
+  sprite->frameCnt = (size_t)READER_strtol(line, 10);
+
+  sprite->frames = (SDL_Texture **)malloc(sprite->frameCnt * sizeof(SDL_Texture *));
+  for (int i = 0; i < sprite->frameCnt; ++i) {
+    line = READER_getline(&reader);
+    sprite->frames[i] = APP_loadTexture(line);
+  }
+
+  line = READER_getline(&reader);
+  sprite->tickPerFrame = (int)READER_strtol(line, 10);
+
+  line = READER_getline(&reader);
+  sprite->loop = (bool)READER_strtol(line, 10);
+  
+  READER_Destroy(&reader);
+}
+
+void SPRITE_Update(Sprite *sprite, Object *object, Uint32 time) {
+
+}

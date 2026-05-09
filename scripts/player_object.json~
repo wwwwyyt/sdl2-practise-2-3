@@ -1,0 +1,45 @@
+{
+    "spriteNum": 2,
+    "sprites": [
+	{ "spritePath": "gfx/32-0.2.4.png" },
+	{ "spritePath": "gfx/Q-5-02.png" }
+    ],
+    "startPosX": 160,
+    "startPosY": 160,
+    "shooterNum": 3,
+    "shooters": [
+	{
+	    "maxBulletNum": 16,
+	    "offsetX": -10,
+	    "offsetY": 0,
+	    "direction": 0,
+	    "speed": -10,
+	    "shootInterval": 5,
+	    "bulletTexturePath": "gfx/bullet-00.png",
+	    "damage": 1,
+	    "radius": 5
+	},
+	{
+	    "maxBulletNum": 16,
+	    "offsetX": 0,
+	    "offsetY": 0,
+	    "direction": 0,
+	    "speed": -10,
+	    "shootInterval": 5,
+	    "bulletTexturePath": "gfx/bullet-00.png",
+	    "damage": 1,
+	    "radius": 5
+	},
+	{
+	    "maxBulletNum": 16,
+	    "offsetX": 10,
+	    "offsetY": 0,
+	    "direction": 0,
+	    "speed": -10,
+	    "shootInterval": 5,
+	    "bulletTexturePath": "gfx/bullet-00.png",
+	    "damage": 1,
+	    "radius": 5
+	}
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "frameCnt": 2,
+    "frames": [
+        "gfx/32-0.2.4-1.png",
+        "gfx/32-0.2.4-2.png"
+    ],
+    "tickPerFrame": 30,
+    "loop": 1
+}

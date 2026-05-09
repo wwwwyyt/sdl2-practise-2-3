@@ -1,0 +1,24 @@
+{
+    "windowTitle": "P2",
+    "windowX": "default",
+    "windowY": "default",
+    "windowH": "default",
+    "windowW": "default",
+    "windowFlags": "SDL_WINDOW_FULLSCREEN_DESKTOP",
+    "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 25,
+        "a": 255
+    },
+    "input_A": 29,
+    "input_B": 27,
+    "input_L": 4,
+    "input_R": 22,
+    "input_Start": 40,
+    "input_Select": 42,
+    "input_Up": 12,
+    "input_Down": 14,
+    "input_Left": 13,
+    "input_Right": 15
+}

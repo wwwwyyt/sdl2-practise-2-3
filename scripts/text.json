@@ -1,0 +1,13 @@
+{
+    "fontNum": 2,
+    "fonts": [
+        {
+            "fontPath": "ttf/SarasaFixedSlabSC-ExtraLight.ttf",
+            "ptsize": 16
+        },
+        {
+            "fontPath": "ttf/VonwaonBitmap 12px.ttf",
+            "ptsize": 12
+        }
+    ]
+}

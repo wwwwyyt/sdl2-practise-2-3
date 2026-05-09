@@ -1,0 +1,109 @@
+# README - p3
+
+p3 基于 V1 的 v0.4.1。
+
+## DONE
+
+将 entity 重命名为 object
+
+将 nonplayer 重命名为 entity
+
+将窗口标题修改为“P2”
+
+将分辨率改为 320x240
+
+在 json2dat.py 脚本中添加帮助文本（仅添加部分）
+
+将 animation 重命名为 sprite
+
+尝试使用创建全屏窗口的选项（失败）
+
+尝试添加修改分辨率的选项（失败）
+
+去掉了退出时打印的“SDL Quit...”语句
+
+在 object 类中添加 clamp 功能（已经在 player 中实现 inline 函数）
+
+暂时解除了 player 的 clamp
+
+暂时在 main 函数中添加了打印屏幕分辨率的语句
+
+在 app 结构体中添加了窗口标题、窗口属性和按键映射
+
+将创建 SDL_window 时的参数来源改为了 app 结构体
+
+在 app 的默认 Create 函数中硬编码了创建 app 时的默认参数
+
+将 main 函数中的按键映射来源从 SDL_Scancode 改为了 app 结构体
+
+添加了 APP_CreateByFile 函数
+
+改进了 json2dat.py 脚本的语法
+
+json2dat.py 脚本现在可以生成文件而不是打印字符串
+
+json2dat.py 脚本生成 .txt 文件
+
+在 APP_CreateByFile 函数中实现了在初始化时进行游戏设置的功能
+
+在 app 的初始化中加入了缩放比例的计算
+
+在 APP_blit 函数中加入缩放比例
+
+在 Object 中添加了检测 object 是否位于窗口中的函数 OBJECT_isInWindow
+
+在子弹飞出屏幕的检测中使用了全局变量 app 和 OBJECT_isInWindow
+
+添加了用于获取 app 的 WindowDisplayMode 的函数 APP_getWindowDisplayMode
+
+为子弹飞出屏幕的检测专门写了一个静态函数（解决了使用全局变量和需要创建 Object 对象的问题）
+
+使用 APP_getWindowDisplayMode 替换了 clamp 中的硬编码
+
+重新启用了 player 的 clamp 
+
+将 hint 的缩放模式改为了 nearest 以用于像素游戏
+
+通过修改 blit 函数解决了游戏缩放的问题
+
+为 clamp 添加了矩形参数以灵活修改限制范围
+
+将 player 的 clamp 改回硬编码（因为修改 blit 后逻辑上的坐标空间是不发生变化的）
+
+删除了 OBJECT_isInWindow
+
+将 bullet 的 isInWindow 修改为不使用 APP_getWindowDisplayMode 的函数
+
+bullet 的 isInWindow 现在使用硬编码
+
+在 player_object 的 CreateByFile 中添加了设置自机 speed 和 radius 的实现
+
+在 app 中添加了 scale 和 offset 用于实现全屏后的 object-fit:contain 效果
+
+在 app 中实现了 scale 和 offset 的自动计算 
+
+通过 blit 函数实现了全屏后的 object-fit:contain 效果
+
+删除了函数 APP_getWindowDisplayMode
+
+改用 SDL_GetWindowSize 获取窗口分辨率
+
+在 app 的 init 中添加了打印 app 的 scale 和 offset 的语句
+
+导入了 TTF 库并补全了初始化和清理用的代码
+
+在 player 的 clamp 中使用了硬编码的 radius
+
+在 app 中添加了用于导入字体的函数 APP_loadFont
+
+使用 TTF_RenderUTF8_Solid_Wrapped 成功显示了多行 UTF8 文本
+
+## TODO
+
+将渲染文本的具体工作交给新建的 text 类完成
+
+reader 需要加入缓冲区功能，需要加入自动管理文本指针的功能。
+
+研究如何读取手柄输入
+
+学习使用 SDL_RenderCopyEx 函数实现纹理的旋转
