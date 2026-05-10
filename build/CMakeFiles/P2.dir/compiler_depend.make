@@ -1357,6 +1357,7 @@ CMakeFiles/P2.dir/src/list.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -1604,6 +1605,7 @@ CMakeFiles/P2.dir/src/main.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -1838,6 +1840,7 @@ CMakeFiles/P2.dir/src/object.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -2075,6 +2078,7 @@ CMakeFiles/P2.dir/src/player.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -2319,6 +2323,7 @@ CMakeFiles/P2.dir/src/player_object.c.o: /home/we/Documents/Projects/Learn\ SDL2
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -2552,6 +2557,7 @@ CMakeFiles/P2.dir/src/queue.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -2785,6 +2791,7 @@ CMakeFiles/P2.dir/src/reader.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -3018,6 +3025,7 @@ CMakeFiles/P2.dir/src/script.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -3259,6 +3267,7 @@ CMakeFiles/P2.dir/src/shooter.c.o: /home/we/Documents/Projects/Learn\ SDL2/练�
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -3496,6 +3505,7 @@ CMakeFiles/P2.dir/src/sprite.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -3741,6 +3751,7 @@ CMakeFiles/P2.dir/src/stage.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \
@@ -3978,6 +3989,7 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/lib/gcc/x86_64-linux-gnu/13/include/shaintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/smmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h \

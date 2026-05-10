@@ -24,7 +24,7 @@ int main(int argc, char *argv[]) {
   // STAGE_CreateByFile(&stage, "scripts/stage.txt");
   Sprite sprite;
   SPRITE_CreateByFile(&sprite, "tests/sprite.txt");
-  Object object = {160, 120, 0, 0, 0};
+  Object object = {{160, 120}, {0, 0}, 0};
   
   while (1) {
     APP_prepareScene();
@@ -33,7 +33,7 @@ int main(int argc, char *argv[]) {
     
     // update
     // STAGE_Update(&app, &stage);
-    SPRITE_Update(&sprite, &object, app.time);
+    SPRITE_Update(&sprite, &object);
     
     APP_presentScene();
     APP_capFrameRate(&then, &remainder);
