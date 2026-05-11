@@ -9,9 +9,11 @@ App app;
 FontManager fm;
 
 int main(int argc, char *argv[]) {
+  // set locale
+  setlocale(LC_ALL, "");
 
   long then = 0; float remainder = 0; /* For keeping frame rate */
-
+  
   // create
   APP_CreateByFile("scripts/app.txt");
   FONT_M_CreateByFile("scripts/font_m.txt");

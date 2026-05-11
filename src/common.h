@@ -7,6 +7,7 @@
 #include <errno.h>
 #include <stdbool.h>
 #include <wchar.h>
+#include <locale.h>
 
 #include "SDL2/SDL.h"
 #include "SDL2/SDL_image.h"

@@ -16,6 +16,7 @@ CMakeFiles/P2.dir/src/app.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P2
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -37,6 +38,7 @@ CMakeFiles/P2.dir/src/app.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P2
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -255,6 +257,7 @@ CMakeFiles/P2.dir/src/bullet.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -276,6 +279,7 @@ CMakeFiles/P2.dir/src/bullet.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -491,6 +495,7 @@ CMakeFiles/P2.dir/src/camera.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -512,6 +517,7 @@ CMakeFiles/P2.dir/src/camera.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -729,6 +735,7 @@ CMakeFiles/P2.dir/src/entity.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -750,6 +757,7 @@ CMakeFiles/P2.dir/src/entity.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -974,6 +982,7 @@ CMakeFiles/P2.dir/src/entity_object.c.o: /home/we/Documents/Projects/Learn\ SDL2
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -995,6 +1004,7 @@ CMakeFiles/P2.dir/src/entity_object.c.o: /home/we/Documents/Projects/Learn\ SDL2
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -1208,6 +1218,7 @@ CMakeFiles/P2.dir/src/list.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -1229,6 +1240,7 @@ CMakeFiles/P2.dir/src/list.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -1456,6 +1468,7 @@ CMakeFiles/P2.dir/src/main.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -1477,6 +1490,7 @@ CMakeFiles/P2.dir/src/main.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -1691,6 +1705,7 @@ CMakeFiles/P2.dir/src/object.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -1712,6 +1727,7 @@ CMakeFiles/P2.dir/src/object.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -1929,6 +1945,7 @@ CMakeFiles/P2.dir/src/player.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -1950,6 +1967,7 @@ CMakeFiles/P2.dir/src/player.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -2174,6 +2192,7 @@ CMakeFiles/P2.dir/src/player_object.c.o: /home/we/Documents/Projects/Learn\ SDL2
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -2195,6 +2214,7 @@ CMakeFiles/P2.dir/src/player_object.c.o: /home/we/Documents/Projects/Learn\ SDL2
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -2408,6 +2428,7 @@ CMakeFiles/P2.dir/src/queue.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -2429,6 +2450,7 @@ CMakeFiles/P2.dir/src/queue.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -2642,6 +2664,7 @@ CMakeFiles/P2.dir/src/reader.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -2663,6 +2686,7 @@ CMakeFiles/P2.dir/src/reader.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -2876,6 +2900,7 @@ CMakeFiles/P2.dir/src/script.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -2897,6 +2922,7 @@ CMakeFiles/P2.dir/src/script.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -3118,6 +3144,7 @@ CMakeFiles/P2.dir/src/shooter.c.o: /home/we/Documents/Projects/Learn\ SDL2/练�
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -3139,6 +3166,7 @@ CMakeFiles/P2.dir/src/shooter.c.o: /home/we/Documents/Projects/Learn\ SDL2/练�
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -3356,6 +3384,7 @@ CMakeFiles/P2.dir/src/sprite.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -3377,6 +3406,7 @@ CMakeFiles/P2.dir/src/sprite.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -3603,6 +3633,7 @@ CMakeFiles/P2.dir/src/stage.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -3624,6 +3655,7 @@ CMakeFiles/P2.dir/src/stage.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -3841,6 +3873,7 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/linux/errno.h \
+  /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
@@ -3862,6 +3895,7 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+  /usr/include/x86_64-linux-gnu/bits/locale.h \
   /usr/include/x86_64-linux-gnu/bits/long-double.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
@@ -4073,6 +4107,8 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/player.c:
 
+/home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/text.h:
+
 /usr/include/x86_64-linux-gnu/bits/select.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/xtestintrin.h:
@@ -4149,8 +4185,6 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/bmiintrin.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/13/include/adxintrin.h:
 
 /usr/local/include/SDL2/SDL_scancode.h:
@@ -4203,13 +4237,19 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
 
+/usr/lib/gcc/x86_64-linux-gnu/13/include/bmiintrin.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
+
+/usr/include/string.h:
+
 /usr/include/x86_64-linux-gnu/bits/endian.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vbmivlintrin.h:
 
 /usr/include/x86_64-linux-gnu/gnu/stubs.h:
-
-/usr/include/string.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512ifmaintrin.h:
 
@@ -4271,7 +4311,11 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /usr/include/alloca.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
+/home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/object.c:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fp16intrin.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fintrin.h:
 
@@ -4313,6 +4357,8 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h:
 
+/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
+
 /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/byteswap.h:
@@ -4333,9 +4379,9 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
-
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
+
+/usr/include/x86_64-linux-gnu/bits/locale.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vnnivlintrin.h:
 
@@ -4360,8 +4406,6 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 /usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
 
 /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/player.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/cldemoteintrin.h:
 
@@ -4401,8 +4445,6 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/immintrin.h:
 
-/home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/text.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/13/include/keylockerintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/lzcntintrin.h:
@@ -4423,9 +4465,9 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 
 /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/list.c:
 
-/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h:
-
 /usr/include/stdio.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/movdirintrin.h:
 
@@ -4470,12 +4512,6 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/avx512fp16intrin.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
-
-/home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/object.c:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/tbmintrin.h:
 
@@ -4534,6 +4570,8 @@ CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P
 /usr/lib/gcc/x86_64-linux-gnu/13/include/xsaveoptintrin.h:
 
 /usr/local/include/SDL2/SDL_keycode.h:
+
+/usr/include/locale.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/avx512vpopcntdqintrin.h:
 

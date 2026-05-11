@@ -17,7 +17,7 @@ void STAGE_CreateByFile(Stage *s, const char *filename) {
 
 void STAGE_Update(App *a, Stage *s) {
 
-  APP_blit(s->background, 160, 120);
+  APP_blit(s->background, 160, 120, NULL);
 
   PLAYER_OBJECT_Update(&(s->pE),
                        &(a->keyboard[a->input_A]),

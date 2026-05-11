@@ -116,6 +116,16 @@ bullet 的 isInWindow 现在使用硬编码
 
 为 Textline 添加了立即显示效果和打字机效果
 
+在 main 函数中添加了 setlocale
+
+在 Textline 中实现了 UTF-8 字符的读取（使用 wchar_t）
+
+在 Textline 的 TEXT_blit 中添加了修改 SDL_Surface 的接口和修改文本对齐属性的接口
+
+在 APP_blit 中添加了修改纹理目标矩形的接口
+
+在 Textline 中实现了左对齐、右对齐和居中对齐
+
 ## TODO
 
 在 PlayerObject 中添加动画，动画对象是 Anime ，在 Sprite 中实现？？

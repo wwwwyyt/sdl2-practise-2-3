@@ -36,7 +36,7 @@ void APP_prepareScene(void);
 void APP_presentScene(void);
 
 SDL_Texture * APP_loadTexture(const char *filename);
-void APP_blit(SDL_Texture *texture, int x, int y);
+void APP_blit(SDL_Texture *texture, int x, int y, void (*modifier)(SDL_Rect *dstrect));
 
 TTF_Font * APP_loadFont(const char *filename, int ptsize);
 

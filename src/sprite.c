@@ -38,6 +38,6 @@ void SPRITE_Update(Sprite *sprite, Object *object) {
     }
     sprite->timer = 0;
   }
-  APP_blit(sprite->frames[sprite->frameIdx], object->P.x, object->P.y);  
+  APP_blit(sprite->frames[sprite->frameIdx], object->P.x, object->P.y, NULL);  
   (sprite->timer)++;
 }

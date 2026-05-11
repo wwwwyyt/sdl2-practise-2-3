@@ -1,5 +1,5 @@
 {
-    "charNum": 24,
+    "maxCharCnt": 16,
     "scriptPath": "tests/dialog.txt",
     "textColor": {
         "r": 0,
@@ -8,6 +8,7 @@
         "a": 255
     },
     "effect": 1,
+    "align": 1,
     "fontIdx": 1,
     "tickPerChar": 10
 }

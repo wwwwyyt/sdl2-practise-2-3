@@ -35,7 +35,7 @@ void SHOOTER_Update(Shooter *shooter, Object *object, int *signal) {
     BULLET_Update(bullet, object, shooter->offset, shooter->flyingV);
     if (bullet->health > 0) {
       if (!shooter->bulletTexture) printf("SHOOTER_Update: bullet has no texture.\n");
-      APP_blit(shooter->bulletTexture, bullet->P.x, bullet->P.y);
+      APP_blit(shooter->bulletTexture, bullet->P.x, bullet->P.y, NULL);
     }
   }
   

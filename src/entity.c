@@ -7,7 +7,7 @@ void ENTITY_Create(Entity *entity) {
 }
 
 void ENTITY_Update(Entity *entity, Object *object, SDL_Texture *sprite) {
-  APP_blit(sprite, object->P.x, object->P.y);
+  APP_blit(sprite, object->P.x, object->P.y, NULL);
   VEC2_add(&(object->P), &(entity->direction));
 }
 

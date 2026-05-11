@@ -189,7 +189,7 @@ TTF_Font * APP_loadFont(const char *filename, int ptsize) {
   return font;
 }
 
-void APP_blit(SDL_Texture *texture, int x, int y) {
+void APP_blit(SDL_Texture *texture, int x, int y, void (*modifier)(SDL_Rect *dstrect)) {
   SDL_Rect dstrect;
 
   SDL_QueryTexture(texture, NULL, NULL, &dstrect.w, &dstrect.h);
@@ -199,6 +199,10 @@ void APP_blit(SDL_Texture *texture, int x, int y) {
   
   dstrect.x = x * app.scale - (double)dstrect.w / 2 + app.offset.x;
   dstrect.y = y * app.scale - (double)dstrect.h / 2 + app.offset.y;
+
+  if (modifier) {
+    modifier(&dstrect);
+  }
   SDL_RenderCopy(app.renderer, texture, NULL, &dstrect);
 }
 

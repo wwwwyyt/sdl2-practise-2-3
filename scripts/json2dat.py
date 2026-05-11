@@ -75,13 +75,14 @@ def cvt_sprite(data: dict):
 
 def cvt_textline(data: dict):
     datastr = ""
-    datastr += str(data["charNum"]) + '\n'
+    datastr += str(data["maxCharCnt"]) + '\n'
     datastr += str(data["scriptPath"]) + '\n'
     datastr += str(data["textColor"]["r"]) + '\n'
     datastr += str(data["textColor"]["g"]) + '\n'
     datastr += str(data["textColor"]["b"]) + '\n'
     datastr += str(data["textColor"]["a"]) + '\n'
     datastr += str(data["effect"]) + '\n'
+    datastr += str(data["align"]) + '\n'
     datastr += str(data["fontIdx"]) + '\n'
     datastr += str(data["tickPerChar"]) + '\n'
     return datastr

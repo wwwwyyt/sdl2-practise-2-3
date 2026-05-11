@@ -17,7 +17,6 @@ typedef struct {
 
 void READER_Create(Reader *reader, const char *filename);
 void READER_Destroy(Reader *reader);
-char **READER_readlines(Reader *reader);
 char* READER_getline(Reader *r);
 void READER_ungetline(Reader *r);
 long READER_strtol(char *str, int base);
@@ -25,4 +24,6 @@ double READER_strtod(char *str);
 char *READER_strcpy(char *str);
 
 void READER_test(void);
+
+char **READER_readlines(Reader *reader);  // Deprecated
 #endif
