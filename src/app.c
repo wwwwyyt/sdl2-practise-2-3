@@ -95,7 +95,7 @@ void APP_CreateByFile(const char *filename) {
   
   // Set window
   line = READER_getline(&reader);
-  app.windowTitle = READER_strcmp(line);
+  app.windowTitle = READER_strcpy(line);
   line = READER_getline(&reader);
   app.windowX = strcmp(line, "default") == 0 ? SDL_WINDOWPOS_UNDEFINED : (int)READER_strtol(line, 10);
   line = READER_getline(&reader);

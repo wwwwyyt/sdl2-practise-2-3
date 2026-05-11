@@ -4,13 +4,16 @@
 #include "common.h"
 #include "app.h"
 #include "player_object.h"
+#include "text.h"
 
-/* It's a stage for test. */
+/* It's a stage for test a STG. */
 
 /* This struct should contain all the data a game would use */
 typedef struct {
   PlayerObject pE;
   SDL_Texture *background;
+  Textline tline;
+  Object tlineObject;
 } Stage;
 
 /* A Stage should only contain these three functions */

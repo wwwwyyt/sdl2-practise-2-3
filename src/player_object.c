@@ -17,12 +17,7 @@ void PLAYER_OBJECT_CreateByFile(PlayerObject *pE, char *filename) {
 
   // Create sprite
   line = READER_getline(&reader);
-  size_t spriteNum = (size_t)READER_strtol(line, 10);
-  // SPRITE_Create(&(pE->sprites), spriteNum);
-  for (size_t cnt = 0; cnt < spriteNum; ++cnt) {
-    line = READER_getline(&reader);
-    // SPRITE_load_frame(&(pE->sprites), cnt, line);
-  }
+  SPRITE_CreateByFile(&(pE->sprite), line);
 
   // Create object
   line = READER_getline(&reader);  
@@ -83,7 +78,7 @@ void PLAYER_OBJECT_Update(PlayerObject *pE, int *shootSignal, int *upSignal, int
 
   PLAYER_Update(&(pE->player), &(pE->object), upSignal, downSignal, leftSignal, rightSignal);
 
-  // SPRITE_Update(&(pE->sprites), 0, &(pE->object));
+  SPRITE_Update(&(pE->sprite), &(pE->object));
 }
 
 void PLAYER_OBJECT_add_shooter(PlayerObject *pE, Shooter *shooter) {

@@ -9,7 +9,7 @@
 #include "reader.h"
 
 typedef struct {
-  Sprite sprites;
+  Sprite sprite;
   Object object;
   List shooters;
   Player player;

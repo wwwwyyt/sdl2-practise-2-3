@@ -1,7 +1,5 @@
 #include "reader.h"
 
-static int ungetlineCnt = 0;
-
 static void freelines(char **lines) {
   if (!lines) return;
   for (char **p = lines; *p; ++p) free(*p);
@@ -64,7 +62,7 @@ char* READER_getline(Reader *r) {
     return NULL;
   }
   char *line = NULL;
-  if (ungetlineCnt == 0) {
+  if (r->ungetlineCnt == 0) {
     if (fgets(r->buf[r->buftop], READER_MAX_LINE, r->fp) == NULL) {
       return NULL;
     }
@@ -80,13 +78,13 @@ char* READER_getline(Reader *r) {
     } else {
       line = r->buf[r->buftop - 1];
     }
-    ungetlineCnt--;
+    (r->ungetlineCnt)--;
   }
   return line;
 }
 
 void READER_ungetline(Reader *r) {
-  ungetlineCnt++;
+  (r->ungetlineCnt)++;
 }
 
 long READER_strtol(char *str, int base) {
@@ -113,7 +111,7 @@ double READER_strtod(char *str) {
   return res;  
 }
 
-char *READER_strcmp(char *str) {
+char *READER_strcpy(char *str) {
   char *newstr = (char *)malloc((strlen(str) + 1) * sizeof(char));
   strcpy(newstr, str);
   return newstr;

@@ -1,0 +1,13 @@
+{
+    "charNum": 24,
+    "scriptPath": "tests/dialog.txt",
+    "textColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 255
+    },
+    "effect": 1,
+    "fontIdx": 1,
+    "tickPerChar": 10
+}

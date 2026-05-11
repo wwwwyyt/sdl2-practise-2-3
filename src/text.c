@@ -1,135 +1,155 @@
 #include "text.h"
 
-extern TextManager tm;
+extern App app;
+extern FontManager fm;
 
-static TextDispBuf tdb2;
-
-static void pre_display(void) {
-  // Clean TextDispBuf
-  free(tdb2.buf);
-  free(tdb2.buf2);
-  
-  // Store current TextDispBuf
-  memcpy(&tdb2, &(tm.tdb), sizeof(TextDispBuf));
-
-  // Copy text to new memory
-  int textlen = strlen(tm.tdb.buf);
-  tdb2.buf = (char *)malloc((textlen + 1) * sizeof(char));
-  strcpy(tdb2.buf, tm.tdb.buf);
-  tdb2.buf2 = (char *)malloc((textlen + 1) * sizeof(char));
-  memset(tdb2.buf2, 0, (textlen + 1) * sizeof(char));
-
-  tm.status = TM_STATUS_DISP;
-}
-
-static void typewriter(SDL_Renderer *renderer) {
-  if (tdb2.frame == tdb2.framePerChar) {
-    tdb2.frame = 0;
-
-    tdb2.buf2[tdb2.bufidx] = tdb2.buf[tdb2.bufidx];
-    tdb2.bufidx += 1;
-  }
-  TEXT_blit(tm.fonts[tdb2.font], renderer, tdb2.buf2, tdb2.color, tdb2.pos.x, tdb2.pos.y);  
-  tdb2.frame += 1;
-}
-
-static void display(SDL_Renderer *renderer) { 
-  switch (tm.tdb.effect) {
-  case TM_EFFECTS_IMMEDIATE:               /* Display text immediately with current TextDispBuf */
-    TEXT_blit(tm.fonts[tm.tdb.font], renderer, tm.tdb.buf, tm.tdb.color, tm.tdb.pos.x, tm.tdb.pos.y);
-    break;
-  case TM_EFFECTS_TYPEWRITER_1:
-    typewriter(renderer);
-    break;
-  case TM_EFFECTS_TYPEWRITER_2:
-    /* TODO */
-    break;
-  case TM_EFFECTS_FADE_IN:
-    /* TODO */    
-    break;
-  default: break;
-  }
-}
-
-void TEXT_CreateByFile(char *filename) {
-  memset(&tm, 0, sizeof(TextManager));
-  memset(&tdb2, 0, sizeof(TextDispBuf));
+void FONT_M_CreateByFile(const char *filename) {
+  memset(&fm, 0, sizeof(FontManager));
 
   Reader reader;
   READER_Create(&reader, filename);
-  char **lines = READER_readlines(&reader);
-  int i = 0;
+  char *line = NULL;
 
-  // Create fonts
-  tm.fontNum = (size_t)READER_strtol(lines[i++], 10);
-  tm.fonts = (TTF_Font **)malloc(tm.fontNum * sizeof(TTF_Font *));
-  for (int j = 0; j < tm.fontNum; ++j) {
-    char *fontPath = lines[i++];
-    int ptsize = (int)READER_strtol(lines[i++], 10);
-    tm.fonts[j] = APP_loadFont(fontPath, ptsize);
+  // Load fonts
+  line = READER_getline(&reader);
+  fm.fontNum = (size_t)READER_strtol(line, 10);
+  fm.fonts = (TTF_Font **)malloc(fm.fontNum * sizeof(TTF_Font *));
+  for (int i = 0; i < fm.fontNum; ++i) {
+    line = READER_getline(&reader);
+    int ptsize = (int)READER_strtol(line, 10);
+
+    line = READER_getline(&reader);
+    fm.fonts[i] = APP_loadFont(line, ptsize);
   }
 
   READER_Destroy(&reader);
 }
 
-void TEXT_Update(App *app) {
-  switch (tm.status) {
-  case TM_STATUS_PRE_DISP:
-    pre_display();
-  case TM_STATUS_DISP:    
-    display(app->renderer);
-    break;
-  default: break;
+void FONT_M_Destroy(void) {
+  for (int i = 0; i < fm.fontNum; ++i) {
+    TTF_CloseFont(fm.fonts[i]);
+    fm.fonts[i] = NULL;
   }
+  free(fm.fonts);
+  fm.fonts = NULL;
 }
 
-void TEXT_display(const char *text) {
-  free(tm.tdb.buf);
-  tm.tdb.buf = (char *)malloc((strlen(text) + 1) * sizeof(char));
-  strcpy(tm.tdb.buf, text);
-  
-  tm.status = TM_STATUS_PRE_DISP;
-}
-
-void TEXT_blit(TTF_Font *font, SDL_Renderer *renderer, char *text, SDL_Color color, int x, int y) {
+void TEXT_blit(TTF_Font *font, const char *text, SDL_Color color, int x, int y, void (*modifier)(SDL_Surface **)) {
   SDL_Surface *textSurface = TTF_RenderUTF8_Solid_Wrapped(font, text, color, 0);
-  SDL_Texture *textTexture = SDL_CreateTextureFromSurface(renderer, textSurface);
+  if (modifier) {
+    modifier(&textSurface);
+  }
+  SDL_Texture *textTexture = SDL_CreateTextureFromSurface(app.renderer, textSurface);
   APP_blit(textTexture, x, y);
   SDL_FreeSurface(textSurface);
 }
 
-void TEXT_set_color(Uint8 r, Uint8 g, Uint8 b, Uint8 a) {
-  tm.tdb.color.r = r;
-  tm.tdb.color.g = g;
-  tm.tdb.color.b = b;
-  tm.tdb.color.a = a;
+void TEXT_LINE_CreateByFile(Textline *tline, const char *filename) {
+  memset(tline, 0, sizeof(Textline));
+
+  Reader reader;
+  READER_Create(&reader, filename);
+  char *line = NULL;
+
+  line = READER_getline(&reader);
+  tline->bufSize = (size_t)READER_strtol(line, 10);
+  tline->buf = (char *)calloc(tline->bufSize, sizeof(char));
+  tline->buf2 = (char *)calloc(tline->bufSize, sizeof(char));
+
+  line = READER_getline(&reader);
+  READER_Create(&(tline->scriptReader), line);
+
+  line = READER_getline(&reader);
+  tline->color.r = (Uint32)READER_strtol(line, 10);
+  line = READER_getline(&reader);
+  tline->color.g = (Uint32)READER_strtol(line, 10);
+  line = READER_getline(&reader);
+  tline->color.b = (Uint32)READER_strtol(line, 10);
+  line = READER_getline(&reader);
+  tline->color.a = (Uint32)READER_strtol(line, 10);
+
+  line = READER_getline(&reader);
+  tline->effect = (TEXT_effect)READER_strtol(line, 10);
+  
+  line = READER_getline(&reader);
+  tline->font = (int)READER_strtol(line, 10);
+
+  line = READER_getline(&reader);
+  tline->tickPerChar = (int)READER_strtol(line, 10);
+
+  READER_Destroy(&reader);
 }
 
-void TEXT_set_pos(double x, double y) {
-  VEC2_set(&(tm.tdb.pos), x, y);
-}
-
-void TEXT_set_effect(int effect) {
-  tm.tdb.effect = effect;
-}
-
-void TEXT_set_font(int font) {
-  tm.tdb.font = font;
-}
-
-void TEXT_set_speed(int framePerChar) {
-  tm.tdb.framePerChar = framePerChar;
-}
-
-void TEXT_set_duration(int duration) {
-  tm.tdb.duration = duration;
-}
-
-void TEXT_Destroy(void) {
-  for (int i = 0; i < tm.fontNum; ++i) {
-    TTF_CloseFont(tm.fonts[i]);
-    tm.fonts[i] = NULL;
+static void updateText(Textline *tline) {
+  char *line = READER_getline(&(tline->scriptReader));
+  if (line) {
+    line[tline->bufSize - 1] = '\0';
+    strcpy(tline->buf, line);
+    tline->charNum = strlen(tline->buf);
+    tline->bufidx = 0;
+    memset(tline->buf2, 0, tline->bufSize);
   }
-  free(tm.fonts);
-  tm.fonts = NULL;
+}
+
+static void effect_immediate(Textline *tline, int *next) {
+  // next-signal trigger
+  if (*next == 1 && tline->lastnext == 0) {  // negative edge
+    updateText(tline);
+    tline->buf[tline->bufSize - 1] = '\0';
+    strcpy(tline->buf2, tline->buf);
+  }
+  // always
+  // Do nothing
+}
+
+static void effect_typewriter(Textline *tline, int *next) {
+  // next-signal trigger
+  if (*next == 1 && tline->lastnext == 0) {  // negative edge
+    if (tline->displaying) {
+      tline->buf[tline->bufSize - 1] = '\0';
+      strcpy(tline->buf2, tline->buf);
+      tline->displaying = false;
+    } else  {
+      updateText(tline);
+      tline->displaying = true;
+    }
+  }
+  // always
+  if (tline->displaying) {
+    if (tline->bufidx == tline->charNum) {
+      tline->displaying = false;
+      tline->bufidx = 0;
+    }
+    if (tline->timer == 0) {
+      tline->buf2[tline->bufidx] = tline->buf[tline->bufidx];
+      tline->bufidx = tline->bufidx + 1;
+    }
+    (tline->timer) = (tline->timer + 1) % tline->tickPerChar;
+  }  
+}
+
+void TEXT_LINE_Update(Textline *tline, Object *object, int *next) {
+  // effects
+  switch (tline->effect) {
+  case TEXT_EFFECT_IMMEDIATE:
+    effect_immediate(tline, next);
+    break;
+  case TEXT_EFFECT_TYPEWRITER:
+    effect_typewriter(tline, next);
+    break;
+  default: break;
+  }
+
+  // blit
+  TEXT_blit(fm.fonts[tline->font], tline->buf2, tline->color, object->P.x, object->P.y, NULL);
+
+  // save last next-signal
+  tline->lastnext = *next;
+}
+
+void TEXT_LINE_Destory(Textline *tline) {
+  free(tline->buf);
+  free(tline->buf2);
+
+  READER_Destroy(&(tline->scriptReader));
 }

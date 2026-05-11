@@ -6,6 +6,7 @@
 #include <math.h>
 #include <errno.h>
 #include <stdbool.h>
+#include <wchar.h>
 
 #include "SDL2/SDL.h"
 #include "SDL2/SDL_image.h"

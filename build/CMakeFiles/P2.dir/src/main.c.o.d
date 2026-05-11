@@ -62,20 +62,19 @@ CMakeFiles/P2.dir/src/main.c.o: \
  /usr/include/x86_64-linux-gnu/bits/errno.h /usr/include/linux/errno.h \
  /usr/include/x86_64-linux-gnu/asm/errno.h \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h /usr/include/wchar.h \
+ /usr/include/x86_64-linux-gnu/bits/wchar.h \
+ /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
  /usr/local/include/SDL2/SDL.h /usr/local/include/SDL2/SDL_main.h \
  /usr/local/include/SDL2/SDL_stdinc.h \
  /usr/local/include/SDL2/SDL_config.h \
  /usr/local/include/SDL2/SDL_platform.h \
  /usr/local/include/SDL2/begin_code.h \
  /usr/local/include/SDL2/close_code.h /usr/include/string.h \
- /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
- /usr/include/strings.h /usr/include/wchar.h \
- /usr/include/x86_64-linux-gnu/bits/wchar.h \
- /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
- /usr/include/inttypes.h \
+ /usr/include/strings.h /usr/include/inttypes.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h /usr/include/ctype.h \
@@ -211,12 +210,12 @@ CMakeFiles/P2.dir/src/main.c.o: \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/reader.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/vector.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/text.h \
- /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/queue.h \
+ /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/object.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/stage.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/player_object.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/player.h \
- /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/object.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/shooter.h \
+ /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/queue.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/bullet.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/utils.h \
  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/list.h \

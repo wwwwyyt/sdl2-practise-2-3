@@ -8,29 +8,6 @@ import sys
 import click
 
 
-def cvt_player_object(data: dict):
-    datastr = ""
-    datastr += str(data["speed"]) + '\n'
-    datastr += str(data["spriteNum"]) + '\n'
-    for i in range(data["spriteNum"]):
-        datastr += str(data["sprites"][i]["spritePath"]) + '\n'
-    datastr += str(data["startPosX"]) + '\n'
-    datastr += str(data["startPosY"]) + '\n'
-    datastr += str(data["radius"]) + '\n'
-    datastr += str(data["shooterNum"]) + '\n'
-    for i in range(data["shooterNum"]):
-        datastr += str(data["shooters"][i]["maxBulletNum"]) + '\n'
-        datastr += str(data["shooters"][i]["offsetX"]) + '\n'
-        datastr += str(data["shooters"][i]["offsetY"]) + '\n'
-        datastr += str(data["shooters"][i]["direction"]) + '\n'
-        datastr += str(data["shooters"][i]["speed"]) + '\n'
-        datastr += str(data["shooters"][i]["shootInterval"]) + '\n'
-        datastr += str(data["shooters"][i]["bulletTexturePath"]) + '\n'
-        datastr += str(data["shooters"][i]["damage"]) + '\n'
-        datastr += str(data["shooters"][i]["radius"]) + '\n'
-    return datastr
-
-
 def cvt_app(data: dict):
     datastr = ""
     datastr += str(data["windowTitle"]) + '\n'
@@ -56,12 +33,33 @@ def cvt_app(data: dict):
     return datastr
 
 
-def cvt_text(data: dict):
+def cvt_font_m(data: dict):
     datastr = ""
     datastr += str(data["fontNum"]) + '\n'
-    for i in range(data["fontNum"]):
-        datastr += str(data["fonts"][i]["fontPath"]) + '\n'
+    for i in range(data["fontNum"]):        
         datastr += str(data["fonts"][i]["ptsize"]) + '\n'
+        datastr += str(data["fonts"][i]["fontPath"]) + '\n'        
+    return datastr
+
+
+def cvt_player_object(data: dict):
+    datastr = ""
+    datastr += str(data["speed"]) + '\n'
+    datastr += str(data["sprite"]) + '\n'
+    datastr += str(data["startPosX"]) + '\n'
+    datastr += str(data["startPosY"]) + '\n'
+    datastr += str(data["radius"]) + '\n'
+    datastr += str(data["shooterNum"]) + '\n'
+    for i in range(data["shooterNum"]):
+        datastr += str(data["shooters"][i]["maxBulletNum"]) + '\n'
+        datastr += str(data["shooters"][i]["offsetX"]) + '\n'
+        datastr += str(data["shooters"][i]["offsetY"]) + '\n'
+        datastr += str(data["shooters"][i]["direction"]) + '\n'
+        datastr += str(data["shooters"][i]["speed"]) + '\n'
+        datastr += str(data["shooters"][i]["shootInterval"]) + '\n'
+        datastr += str(data["shooters"][i]["bulletTexturePath"]) + '\n'
+        datastr += str(data["shooters"][i]["damage"]) + '\n'
+        datastr += str(data["shooters"][i]["radius"]) + '\n'
     return datastr
 
 
@@ -75,14 +73,29 @@ def cvt_sprite(data: dict):
     return datastr
 
 
+def cvt_textline(data: dict):
+    datastr = ""
+    datastr += str(data["charNum"]) + '\n'
+    datastr += str(data["scriptPath"]) + '\n'
+    datastr += str(data["textColor"]["r"]) + '\n'
+    datastr += str(data["textColor"]["g"]) + '\n'
+    datastr += str(data["textColor"]["b"]) + '\n'
+    datastr += str(data["textColor"]["a"]) + '\n'
+    datastr += str(data["effect"]) + '\n'
+    datastr += str(data["fontIdx"]) + '\n'
+    datastr += str(data["tickPerChar"]) + '\n'
+    return datastr
+
+
 @click.command()
 @click.argument(
     'src',
     type=click.Choice([
-        'app',
-        'player_object',
+        "app",
+        "font_m",        
+        "player_object",
         "sprite",
-        "text",
+        "textline",
     ])
 )
 def main(src):
@@ -98,8 +111,10 @@ def main(src):
             datastr = cvt_player_object(data)
         if src == "sprite":
             datastr = cvt_sprite(data)            
-        if src == "text":
-            datastr = cvt_text(data)
+        if src == "font_m":
+            datastr = cvt_font_m(data)
+        if src == "textline":
+            datastr = cvt_textline(data)
 
     with open(f"{src}.txt", "w", encoding="utf-8") as f:
         f.write(datastr)

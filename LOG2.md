@@ -110,6 +110,12 @@ bullet 的 isInWindow 现在使用硬编码
 
 在 App 中添加了帧计时器 app.time
 
+在 Sprite 中实现了循环动画和非循环动画
+
+实现了字体管理器 FontManager 和文本行 Textline
+
+为 Textline 添加了立即显示效果和打字机效果
+
 ## TODO
 
 在 PlayerObject 中添加动画，动画对象是 Anime ，在 Sprite 中实现？？

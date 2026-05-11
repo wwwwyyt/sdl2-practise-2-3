@@ -11,7 +11,8 @@ typedef struct {
   char *filename;
   char **lines;
   char buf[READER_BUF_SIZE][READER_MAX_LINE];
-  int buftop;  
+  int buftop;
+  int ungetlineCnt;
 } Reader;
 
 void READER_Create(Reader *reader, const char *filename);
@@ -21,7 +22,7 @@ char* READER_getline(Reader *r);
 void READER_ungetline(Reader *r);
 long READER_strtol(char *str, int base);
 double READER_strtod(char *str);
-char *READER_strcmp(char *str);
+char *READER_strcpy(char *str);
 
 void READER_test(void);
 #endif

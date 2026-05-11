@@ -3590,6 +3590,7 @@ CMakeFiles/P2.dir/src/stage.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/shooter.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/sprite.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/stage.h \
+  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/text.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/utils.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/vector.h \
   /usr/include/alloca.h \
@@ -3826,7 +3827,7 @@ CMakeFiles/P2.dir/src/stage.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/
 CMakeFiles/P2.dir/src/text.c.o: /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/text.c \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/app.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/common.h \
-  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/queue.h \
+  /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/object.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/reader.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/text.h \
   /home/we/Documents/Projects/Learn\ SDL2/练习/P2-active/3/src/vector.h \

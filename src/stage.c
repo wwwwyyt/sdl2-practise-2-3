@@ -8,6 +8,11 @@ void STAGE_CreateByFile(Stage *s, const char *filename) {
   PLAYER_OBJECT_CreateByFile(&(s->pE), "scripts/player_object.txt");
   
   s->background = APP_loadTexture("gfx/grid.png");
+
+  TEXT_LINE_CreateByFile(&(s->tline), "scripts/textline.txt");
+  memset(&(s->tlineObject), 0, sizeof(Object));
+  s->tlineObject.P.x = 160;
+  s->tlineObject.P.y = 120;
 }
 
 void STAGE_Update(App *a, Stage *s) {
@@ -20,9 +25,13 @@ void STAGE_Update(App *a, Stage *s) {
                        &(a->keyboard[a->input_Down]),
                        &(a->keyboard[a->input_Left]),
                        &(a->keyboard[a->input_Right]));
+  
+  TEXT_LINE_Update(&(s->tline),
+                   &(s->tlineObject),
+                   &(a->keyboard[a->input_B]));
 }
 
-void STAGE_Destroy(Stage *stage) {
-  
+void STAGE_Destroy(Stage *s) {
+  TEXT_LINE_Destory(&(s->tline));
 }
 

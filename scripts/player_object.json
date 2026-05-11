@@ -1,10 +1,7 @@
 {
     "speed": 3,
     "spriteNum": 2,
-    "sprites": [
-	{ "spritePath": "gfx/32-0.2.4.png" },
-	{ "spritePath": "gfx/Q-5-02.png" }
-    ],
+    "sprite": "scripts/sprite.txt",
     "startPosX": 160,
     "startPosY": 160,
     "radius": 4,
