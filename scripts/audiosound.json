@@ -1,0 +1,9 @@
+{
+    "soundCnt": 4,
+    "sounds": [
+        "audio/clap.ogg",
+        "audio/dubstep-reverb-snare.ogg",
+        "audio/snare.ogg",
+        "audio/techno-clap-snare.ogg"
+    ]
+}

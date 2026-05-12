@@ -26,17 +26,17 @@ typedef struct {
   size_t bufSize;               /* Text buffer size (Byte). Should not be modified */
   size_t maxCharCnt;            /* Max char count */
   size_t charCnt;               /* Valid char count in buf1 */
-  int charidx;                   /* Should not be modified */  
+  int charidx;                  /* Should not be modified */  
   Reader scriptReader;
   int timer;                    /* Should not be modified */
   
   SDL_Color color;              /* Color of text */
-  TextEffect effect;           /* Display effect */
+  TextEffect effect;            /* Display effect */
   int font;                     /* Text font idx */
   int tickPerChar;              /* Text display speed */
   int lastnext;                 /* Save the last next-signal */
   bool displaying;          /* The flag of Textline displaying text */
-  TextAlign align;
+  TextAlign align;          /* Text align choice */
 } Textline;
 
 void FONT_M_CreateByFile(const char *filename);

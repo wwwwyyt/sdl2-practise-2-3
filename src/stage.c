@@ -13,6 +13,12 @@ void STAGE_CreateByFile(Stage *s, const char *filename) {
   memset(&(s->tlineObject), 0, sizeof(Object));
   s->tlineObject.P.x = 160;
   s->tlineObject.P.y = 120;
+
+  AUDIO_SOUND_CreateByFile(&(s->sounds), "scripts/audiosound.txt");
+
+  AUDIO_MUSIC_CreateByFile(&(s->music), "scripts/audiomusic.txt");
+
+  AUDIO_MUSIC_play(&(s->music));
 }
 
 void STAGE_Update(App *a, Stage *s) {
@@ -29,9 +35,12 @@ void STAGE_Update(App *a, Stage *s) {
   TEXT_LINE_Update(&(s->tline),
                    &(s->tlineObject),
                    &(a->keyboard[a->input_B]));
+
+  AUDIO_SOUND_Update(&(s->sounds), &(a->keyboard[a->input_A]), 1);
 }
 
 void STAGE_Destroy(Stage *s) {
   TEXT_LINE_Destory(&(s->tline));
+  AUDIO_SOUND_Destroy(&(s->sounds));
 }
 

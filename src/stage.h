@@ -5,6 +5,7 @@
 #include "app.h"
 #include "player_object.h"
 #include "text.h"
+#include "audio.h"
 
 /* It's a stage for test a STG. */
 
@@ -14,6 +15,8 @@ typedef struct {
   SDL_Texture *background;
   Textline tline;
   Object tlineObject;
+  AudioSound sounds;
+  AudioMusic music;
 } Stage;
 
 /* A Stage should only contain these three functions */

@@ -5,9 +5,10 @@ extern App app;
 static void init(void) {
   Uint32 rendererFlags = SDL_RENDERER_ACCELERATED;
 
-  // Init SDL
-  if (SDL_Init(SDL_INIT_VIDEO) < 0) {
-    SDL_GetError();
+  // Initialize SDL
+  if (SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO) < 0) {
+    printf("SDL could not be initialized!\n"
+           "SDL_Error: %s\n", SDL_GetError());
   }
 
   // Create window
@@ -46,14 +47,19 @@ static void init(void) {
     printf("Could not create renderer: %s\n", SDL_GetError());
   }
 
-  // Init image
+  // Initialize image
   if (!IMG_Init(IMG_INIT_JPG | IMG_INIT_PNG)) {
     printf("Could not init SDL_image: %s\n", SDL_GetError());
   }
 
-  // Init ttf
+  // Initialize ttf
   if( TTF_Init() == -1 ) {
     printf("Could not init SDL_ttf: %s\n", SDL_GetError());
+  }
+
+  // Initialize mixer
+  if(Mix_OpenAudio(22050, MIX_DEFAULT_FORMAT, 2, 4096) == -1) {
+    printf("Could not init SDL_mixer: %s\n", SDL_GetError());
   }
 }
 
@@ -189,6 +195,8 @@ TTF_Font * APP_loadFont(const char *filename, int ptsize) {
   return font;
 }
 
+
+
 void APP_blit(SDL_Texture *texture, int x, int y, void (*modifier)(SDL_Rect *dstrect)) {
   SDL_Rect dstrect;
 
@@ -244,6 +252,7 @@ static void doKeyUp(SDL_KeyboardEvent *event) {
 void APP_cleanup(void) {
   SDL_DestroyRenderer(app.renderer);
   SDL_DestroyWindow(app.window);
+  Mix_CloseAudio();
   TTF_Quit();
   IMG_Quit();
   SDL_Quit();

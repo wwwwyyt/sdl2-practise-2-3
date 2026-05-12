@@ -126,6 +126,10 @@ bullet 的 isInWindow 现在使用硬编码
 
 在 Textline 中实现了左对齐、右对齐和居中对齐
 
+添加了 AudioSound 用于管理效果音的播放
+
+添加了 AudioMusic 用于管理背景音乐的播放
+
 ## TODO
 
 在 PlayerObject 中添加动画，动画对象是 Anime ，在 Sprite 中实现？？

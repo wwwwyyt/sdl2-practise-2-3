@@ -33,6 +33,22 @@ def cvt_app(data: dict):
     return datastr
 
 
+def cvt_audiosound(data: dict):
+    datastr = ""
+    datastr += str(data["soundCnt"]) + '\n'
+    for i in range(data["soundCnt"]):
+        datastr += str(data["sounds"][i]) + '\n'
+    return datastr
+
+
+def cvt_audiomusic(data: dict):
+    datastr = ""
+    datastr += str(data["music"]) + '\n'
+    datastr += str(data["loop"]) + '\n'
+    datastr += str(data["channel"]) + '\n'
+    return datastr
+
+
 def cvt_font_m(data: dict):
     datastr = ""
     datastr += str(data["fontNum"]) + '\n'
@@ -93,6 +109,8 @@ def cvt_textline(data: dict):
     'src',
     type=click.Choice([
         "app",
+        "audiosound",
+        "audiomusic",
         "font_m",        
         "player_object",
         "sprite",
@@ -108,6 +126,10 @@ def main(src):
         data: dict = json.load(f)
         if src == "app":
             datastr = cvt_app(data)
+        if src == "audiosound":
+            datastr = cvt_audiosound(data)
+        if src == "audiomusic":
+            datastr = cvt_audiomusic(data)            
         if src == "player_object":
             datastr = cvt_player_object(data)
         if src == "sprite":
